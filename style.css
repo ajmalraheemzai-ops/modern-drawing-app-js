@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  min-height:100vh;
+  background: linear-gradient(135deg,#667eea,#764ba2);
+  display:flex;
+  flex-direction:column;
+}
+
+/* Layout */
+.container{
+  display:flex;
+  gap:20px;
+  padding:20px;
+  max-width:1200px;
+  margin:auto;
+  width:100%;
+}
+
+/* Sidebar */
+.tools-board{
+  width:240px;
+  padding:20px;
+  border-radius:20px;
+  background:rgba(255,255,255,0.1);
+  backdrop-filter:blur(15px);
+  color:#fff;
+  box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.tools-board h2{
+  text-align:center;
+  margin-bottom:20px;
+}
+
+.row{
+  margin-bottom:20px;
+}
+
+.row label{
+  font-size:14px;
+  margin-bottom:10px;
+  display:block;
+}
+
+.options{
+  list-style:none;
+}
+
+.option{
+  padding:10px;
+  border-radius:10px;
+  margin-bottom:8px;
+  cursor:pointer;
+  transition:0.3s;
+  background:rgba(255,255,255,0.1);
+}
+
+.option:hover,
+.option.active{
+  background:#fff;
+  color:#333;
+  font-weight:500;
+}
+
+/* Colors */
+.colors .options{
+  display:flex;
+  justify-content:space-between;
+}
+
+.colors .option{
+  height:25px;
+  width:25px;
+  border-radius:50%;
+}
+
+.colors .option:nth-child(1){ background:#fff;}
+.colors .option:nth-child(2){ background:#000;}
+.colors .option:nth-child(3){ background:#ff4d4d;}
+.colors .option:nth-child(4){ background:#4caf50;}
+.colors .option:nth-child(5){ background:#667eea;}
+
+.colors .selected{
+  border:3px solid #fff;
+}
+
+/* Buttons */
+.buttons button{
+  width:100%;
+  padding:10px;
+  border:none;
+  border-radius:10px;
+  margin-bottom:10px;
+  cursor:pointer;
+  font-weight:500;
+  transition:0.3s;
+}
+
+.clear-canvas{
+  background:#fff;
+  color:#333;
+}
+
+.clear-canvas:hover{
+  background:#ddd;
+}
+
+.save-img{
+  background:linear-gradient(135deg,#667eea,#764ba2);
+  color:#fff;
+}
+
+.save-img:hover{
+  opacity:0.9;
+}
+
+/* Canvas */
+.drawing-board{
+  flex:1;
+  background:#fff;
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+canvas{
+  width:100%;
+  height:100%;
+}
+
+/* Footer */
+footer{
+  text-align:center;
+  color:#fff;
+  padding:15px;
+  margin-top:auto;
+  font-size:14px;
+}
+
+/* Mobile */
+@media(max-width:768px){
+  .container{
+    flex-direction:column;
+  }
+
+  .tools-board{
+    width:100%;
+  }
+}
